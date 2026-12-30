@@ -1,0 +1,62 @@
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f2f2f2;
+  margin: 50px 20px;
+}
+
+/* Top section (heading + input + button) */
+.top-section {
+  margin-bottom: 40px; /* Space between input/button and result div */
+}
+
+/* Heading */
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+#numberInput {
+  padding: 10px;
+  font-size: 16px;
+  width: 150px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+/* Button */
+#btn, #deleteBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 15px; /* Space between table and delete button */
+}
+
+#btn:hover, #deleteBtn:hover {
+  background-color: #45a049;
+}
+
+/* Result div styling */
+#result {
+  padding: 20px;
+  display: inline-block;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: left;
+  min-width: 200px;
+  margin-top: 20px; /* Space between input and table */
+}
+
+/* Each line spacing */
+#result p {
+  margin: 5px 0;
+}

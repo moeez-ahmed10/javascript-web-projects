@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Name:</label><br>
+        <input type="text" id="name"><br>
+        <p id="name_err" style="color:red;"></p>
+
+        <label>Email:</label><br>
+        <input type="text" id="email"><br>
+        <p id="email_err" style="color:red;"></p>
+
+        <label>Phone:</label><br>
+        <input type="text" id="phone"><br>
+        <p id="phone_err" style="color:red;"></p>
+
+        <label>Password:</label><br>
+        <input type="password" id="password"><br>
+        <p id="pass_err" style="color:red;"></p>
+
+        <label>Confirm Password:</label><br>
+        <input type="password" id="confirm_password"><br>
+        <p id="confirm_err" style="color:red;"></p>
+
+        <!-- Number -->
+    <label>Age</label>
+    <input type="number" id="age" min="1" max="100">
+
+    <!-- Date -->
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+
+    <!-- Radio Buttons -->
+    <label>Gender</label>
+    <input type="radio" name="gender" value="Male" class="inline"> Male
+    <input type="radio" name="gender" value="Female" class="inline"> Female
+    <input type="radio" name="gender" value="Other" class="inline"> Other
+
+    <!-- Checkboxes -->
+    <label>Skills</label>
+    <input type="checkbox" value="HTML" class="skill inline"> HTML
+    <input type="checkbox" value="CSS" class="skill inline"> CSS
+    <input type="checkbox" value="JavaScript" class="skill inline"> JavaScript
+
+    <!-- Select Dropdown -->
+    <label>Country</label>
+    <select id="country">
+        <option value="">Select Country</option>
+        <option>Pakistan</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+    </select>
+
+    <!-- Textarea -->
+    <label>About Yourself</label>
+    <textarea id="about" rows="4"></textarea>
+
+    <!-- File Upload -->
+    <label>Upload Resume</label>
+    <input type="file" id="file">
+
+    <!-- Range -->
+    <label>Experience Level (0–10)</label>
+    <input type="range" id="experience" min="0" max="10">
+
+    <!-- Submit Button -->
+    <button type="submit">Submit Form</button>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="logic.js"></script>
+
+</body>
+</html>

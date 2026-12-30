@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>WeatherFinder</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="container">
+  <div class="weather-card">
+    <h1>Check Weather</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="weatherInfo" class="hidden">
+  <img id="icon">
+  <h2 id="city"></h2>
+  <h1 id="temp"></h1>
+  <p id="condition"></p>
+  <p id="wind"></p>
+  <p id="humidity"></p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 WeatherFinder | Designed By Moeez Ahmed with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
